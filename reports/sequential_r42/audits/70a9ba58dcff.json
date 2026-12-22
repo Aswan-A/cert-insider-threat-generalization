@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "run_id": "70a9ba58dcff",
+  "metrics_recomputed": true,
+  "calibration_held_out": true,
+  "model": "xgb",
+  "protocol": "S3",
+  "seed": 22
+}

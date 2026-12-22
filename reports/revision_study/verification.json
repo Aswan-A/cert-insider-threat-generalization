@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "verified_runs": 52,
+  "expected": 52,
+  "earlier_runs_preserved": 97,
+  "weighted_metric_self_checks": 30,
+  "paired_comparisons": 86,
+  "requested_bootstrap_resamples": 1000,
+  "pair_alignment": "unit_id, user, date and label equality asserted",
+  "refit_threshold_metrics": "not interpreted; calibration rows are fitted"
+}

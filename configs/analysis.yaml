@@ -1,0 +1,9 @@
+seed: 11
+adversarial_samples_per_side: 20000
+adversarial_trees: 100
+adversarial_depth: 10
+identity_days_per_user: 30
+identity_trees: 100
+identity_depth: 15
+permutation_samples_per_class: 2000
+permutation_repeats: 3

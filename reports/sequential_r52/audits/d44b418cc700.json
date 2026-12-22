@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "run_id": "d44b418cc700",
+  "metrics_recomputed": true,
+  "calibration_held_out": true,
+  "model": "lstm_rf",
+  "protocol": "S1",
+  "seed": 11
+}

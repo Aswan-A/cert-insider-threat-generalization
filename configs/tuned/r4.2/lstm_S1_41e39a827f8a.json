@@ -1,0 +1,12 @@
+{
+  "best_params": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "learning_rate": 0.0003
+  },
+  "tuning_trials_completed": 6,
+  "validation_two_classes": true,
+  "selection_metric": "validation average precision",
+  "run_id": "41e39a827f8a"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "dataset": "r4.2",
+    "train_frac": 0.6,
+    "fit": {
+      "n": 205687,
+      "n_pos": 300,
+      "n_users": 1000,
+      "n_insiders": 26,
+      "n_positive_users": 27,
+      "date_min": "2010-01-02",
+      "date_max": "2010-08-31"
+    },
+    "val": {
+      "n": 44000,
+      "n_pos": 168,
+      "n_users": 1000,
+      "n_insiders": 24,
+      "n_positive_users": 26,
+      "date_min": "2010-09-08",
+      "date_max": "2010-10-21"
+    },
+    "test": {
+      "n": 201000,
+      "n_pos": 415,
+      "n_users": 1000,
+      "n_insiders": 32,
+      "n_positive_users": 34,
+      "date_min": "2010-10-29",
+      "date_max": "2011-05-17"
+    },
+    "underpowered": false
+  },
+  {
+    "dataset": "r4.2",
+    "train_frac": 0.7,
+    "fit": {
+      "n": 241300,
+      "n_pos": 424,
+      "n_users": 1000,
+      "n_insiders": 39,
+      "n_positive_users": 41,
+      "date_min": "2010-01-02",
+      "date_max": "2010-10-12"
+    },
+    "val": {
+      "n": 52000,
+      "n_pos": 173,
+      "n_users": 1000,
+      "n_insiders": 17,
+      "n_positive_users": 18,
+      "date_min": "2010-10-20",
+      "date_max": "2010-12-10"
+    },
+    "test": {
+      "n": 151000,
+      "n_pos": 268,
+      "n_users": 1000,
+      "n_insiders": 20,
+      "n_positive_users": 21,
+      "date_min": "2010-12-18",
+      "date_max": "2011-05-17"
+    },
+    "underpowered": false
+  },
+  {
+    "dataset": "r5.2",
+    "train_frac": 0.6,
+    "fit": {
+      "n": 424991,
+      "n_pos": 353,
+      "n_users": 2000,
+      "n_insiders": 31,
+      "n_positive_users": 31,
+      "date_min": "2010-01-02",
+      "date_max": "2010-09-08"
+    },
+    "val": {
+      "n": 92000,
+      "n_pos": 146,
+      "n_users": 2000,
+      "n_insiders": 22,
+      "n_positive_users": 22,
+      "date_min": "2010-09-16",
+      "date_max": "2010-10-31"
+    },
+    "test": {
+      "n": 414000,
+      "n_pos": 664,
+      "n_users": 2000,
+      "n_insiders": 60,
+      "n_positive_users": 60,
+      "date_min": "2010-11-08",
+      "date_max": "2011-06-02"
+    },
+    "underpowered": false
+  },
+  {
+    "dataset": "r5.2",
+    "train_frac": 0.7,
+    "fit": {
+      "n": 498090,
+      "n_pos": 479,
+      "n_users": 2000,
+      "n_insiders": 42,
+      "n_positive_users": 42,
+      "date_min": "2010-01-02",
+      "date_max": "2010-10-21"
+    },
+    "val": {
+      "n": 108000,
+      "n_pos": 241,
+      "n_users": 2000,
+      "n_insiders": 25,
+      "n_positive_users": 25,
+      "date_min": "2010-10-29",
+      "date_max": "2010-12-21"
+    },
+    "test": {
+      "n": 312000,
+      "n_pos": 453,
+      "n_users": 2000,
+      "n_insiders": 49,
+      "n_positive_users": 49,
+      "date_min": "2010-12-29",
+      "date_max": "2011-06-02"
+    },
+    "underpowered": false
+  }
+]

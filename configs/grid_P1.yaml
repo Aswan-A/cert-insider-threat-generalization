@@ -1,0 +1,4 @@
+datasets: [r4.2]
+protocols: [S3, S5]
+imbalances: [none, class_weight, smote]
+excluded: [[S3, smote], [S5, none], [S5, class_weight]]

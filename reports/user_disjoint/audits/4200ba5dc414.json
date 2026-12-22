@@ -1,0 +1,14 @@
+{
+  "run_id": "4200ba5dc414",
+  "passed": true,
+  "metrics_recomputed": {
+    "precision": 0.918918918918919,
+    "recall": 0.9444444444444444,
+    "f1": 0.9315068493150684,
+    "accuracy": 0.9997524752475248,
+    "pr_auc": 0.9455498967207666,
+    "roc_auc": 0.9951811809826093
+  },
+  "test_membership_verified": true,
+  "calibration_separation_verified": true
+}

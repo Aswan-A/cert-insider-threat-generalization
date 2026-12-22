@@ -1,0 +1,1910 @@
+[
+  {
+    "kind": "no_G2",
+    "baseline": "b2dd79faedd0",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S1",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_no_G2",
+      "feature_groups": [
+        "G1",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r42",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "7f86e8c58328"
+  },
+  {
+    "kind": "no_G2",
+    "baseline": "0bebab67ab4c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_no_G2",
+      "feature_groups": [
+        "G1",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r42",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "cbc5c433dd3d"
+  },
+  {
+    "kind": "no_G2",
+    "baseline": "340f3812de77",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S1",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_no_G2",
+      "feature_groups": [
+        "G1",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r52",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "a4bd12e3dec60f020ac90acdd10f59ad745f06f387f78a7f12c89d2c7e12438b",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "e108e6ac0c81"
+  },
+  {
+    "kind": "no_G2",
+    "baseline": "b5f61beb2e9f",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_no_G2",
+      "feature_groups": [
+        "G1",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r52",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "a4bd12e3dec60f020ac90acdd10f59ad745f06f387f78a7f12c89d2c7e12438b",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "ff18a7c92582"
+  },
+  {
+    "kind": "window1",
+    "baseline": "4070659ddf0a",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 1,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S1",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_window1",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r42",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "94ee7e4ecc1f"
+  },
+  {
+    "kind": "window1",
+    "baseline": "0db1542a892c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 1,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_window1",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r42",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "c9c3041cbb47"
+  },
+  {
+    "kind": "window1",
+    "baseline": "ea5847d3269e",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 1,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S1",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_window1",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r52",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "a4bd12e3dec60f020ac90acdd10f59ad745f06f387f78a7f12c89d2c7e12438b",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "fd1b7951ff05"
+  },
+  {
+    "kind": "window1",
+    "baseline": "a47cb98b2184",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 1,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_window1",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r52",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "a4bd12e3dec60f020ac90acdd10f59ad745f06f387f78a7f12c89d2c7e12438b",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "5ac9a7e1f92a"
+  },
+  {
+    "kind": "cutoff60",
+    "baseline": "0db1542a892c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.6,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_cutoff60",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff60",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "99be4dc9dc4e14df206aa0d044ac3b8c9a5706a34e457db13d8e0e244f03aa54",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "4f0ca3fa6321"
+  },
+  {
+    "kind": "cutoff70",
+    "baseline": "0db1542a892c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.7,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_cutoff70",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff70",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "76ebeb969bde241a3b0556fb0a6967bca55c5e5618a6e8f2878a52b3b1f1c931",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "676ce4981e12"
+  },
+  {
+    "kind": "cutoff60",
+    "baseline": "0bebab67ab4c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.6,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_cutoff60",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff60",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "99be4dc9dc4e14df206aa0d044ac3b8c9a5706a34e457db13d8e0e244f03aa54",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "4b1e54460332"
+  },
+  {
+    "kind": "cutoff70",
+    "baseline": "0bebab67ab4c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.7,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_cutoff70",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff70",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "76ebeb969bde241a3b0556fb0a6967bca55c5e5618a6e8f2878a52b3b1f1c931",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "8e7f6e80afcb"
+  },
+  {
+    "kind": "cutoff60",
+    "baseline": "a47cb98b2184",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.6,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_cutoff60",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff60",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "87efec83a890a27a3d9e7217b698c3e8369bdd05547623b7ff53ccea621fa553",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "460a998686fe"
+  },
+  {
+    "kind": "cutoff70",
+    "baseline": "a47cb98b2184",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.7,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_cutoff70",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff70",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "5177d46755f19e76fe7eda795928bd467255bac3a20e2a1062418b9cec6c79f4",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "4f96cfbd2d0b"
+  },
+  {
+    "kind": "cutoff60",
+    "baseline": "b5f61beb2e9f",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.6,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_cutoff60",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff60",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "87efec83a890a27a3d9e7217b698c3e8369bdd05547623b7ff53ccea621fa553",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "26e3f743167a"
+  },
+  {
+    "kind": "cutoff70",
+    "baseline": "b5f61beb2e9f",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 8,
+      "patience": 3,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.7,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "xgb",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "n_jobs": 4,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "search": {
+        "n_estimators": [
+          200,
+          300,
+          500
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "learning_rate": [
+          0.02,
+          0.05,
+          0.1
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.8,
+          1.0
+        ]
+      },
+      "ablation": "robust_cutoff70",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/oneday_robustness/cutoff70",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "5177d46755f19e76fe7eda795928bd467255bac3a20e2a1062418b9cec6c79f4",
+      "implementation_hash": "b16bcb052ece4a230f05f7e8b65570b13217dcceabad55e77ea31f8ed3576198",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "5465538f2de7"
+  },
+  {
+    "kind": "convergence20",
+    "baseline": "ef4f691fbec2",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 20,
+      "patience": 5,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "gru",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_convergence20",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r42",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+      "implementation_hash": "b390fc5fb3964a93ca150cc2f9a6d5e9e000e903e0572bb3fe022b60f4f42014",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "dd4561197999"
+  },
+  {
+    "kind": "convergence20",
+    "baseline": "0db1542a892c",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r4.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 20,
+      "patience": 5,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r4.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_convergence20",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r42",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+    },
+    "run_id": "2655d21a3f8d"
+  },
+  {
+    "kind": "convergence20",
+    "baseline": "7d57d0895c9e",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 20,
+      "patience": 5,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "gru",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_convergence20",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r52",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "a4bd12e3dec60f020ac90acdd10f59ad745f06f387f78a7f12c89d2c7e12438b",
+      "implementation_hash": "b390fc5fb3964a93ca150cc2f9a6d5e9e000e903e0572bb3fe022b60f4f42014",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "8c8a8c9d974e"
+  },
+  {
+    "kind": "convergence20",
+    "baseline": "a47cb98b2184",
+    "config": {
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "datasets": [
+        "r5.2"
+      ],
+      "device": "cuda:0",
+      "batch_size": 512,
+      "window_days": 14,
+      "epochs": 20,
+      "patience": 5,
+      "amp": true,
+      "sequence_ram_limit_gb": 8,
+      "smote_ratio": 0.1,
+      "train_frac": 0.8,
+      "val_frac": 0.15,
+      "gap_days": 7,
+      "roll_min_train_days": 120,
+      "roll_test_days": 30,
+      "bootstrap_n": 200,
+      "tuning_trials": 0,
+      "chunk_rows": 100000,
+      "raw": "Datasets",
+      "processed": "data/processed",
+      "results": "results/oneday_robustness",
+      "models": [
+        "xgb",
+        "rf",
+        "lstm",
+        "gru",
+        "lstm_rf"
+      ],
+      "hybrid_rf": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_jobs": 4
+      },
+      "dataset": "r5.2",
+      "protocol": "S3",
+      "model": "lstm",
+      "imbalance": "none",
+      "seed": 11,
+      "fold": 0,
+      "model_params": {
+        "hidden_size": 64,
+        "num_layers": 1,
+        "dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      "search": {
+        "hidden_size": [
+          32,
+          64,
+          128
+        ],
+        "num_layers": [
+          1,
+          2
+        ],
+        "dropout": [
+          0.1,
+          0.2,
+          0.3
+        ],
+        "learning_rate": [
+          0.0003,
+          0.001,
+          0.003
+        ]
+      },
+      "ablation": "robust_convergence20",
+      "feature_groups": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "split_root": "splits/sequential_r52",
+      "study": "oneday_robustness_v1",
+      "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+      "split_manifest_sha256": "a4bd12e3dec60f020ac90acdd10f59ad745f06f387f78a7f12c89d2c7e12438b",
+      "implementation_hash": "96e1decf1d5e41b7cd2f7fbaaad62600382d6ccc956ed2aa79b703486bb30909",
+      "dataset_fingerprint": "14ebb92a5756b559b4f265a5cbd39c90576f9baaaadec04b0cae7a2ad6e9228a"
+    },
+    "run_id": "7bdcb8e3af5b"
+  }
+]

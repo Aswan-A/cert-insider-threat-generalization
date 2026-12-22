@@ -1,0 +1,431 @@
+{
+  "passed": true,
+  "runs_checked": 25,
+  "comparisons": [
+    {
+      "model": "xgb",
+      "protocol": "S1",
+      "seed": 11,
+      "r42_run": "b2dd79faedd0",
+      "r52_run": "340f3812de77",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "xgb",
+      "protocol": "S1",
+      "seed": 22,
+      "r42_run": "2e2f948eef7d",
+      "r52_run": "80c826b60a9d",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "xgb",
+      "protocol": "S1",
+      "seed": 33,
+      "r42_run": "16868f259705",
+      "r52_run": "caecf8572442",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "xgb",
+      "protocol": "S3",
+      "seed": 11,
+      "r42_run": "0bebab67ab4c",
+      "r52_run": "b5f61beb2e9f",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "xgb",
+      "protocol": "S3",
+      "seed": 22,
+      "r42_run": "70a9ba58dcff",
+      "r52_run": "c1ce0e427845",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "rf",
+      "protocol": "S1",
+      "seed": 11,
+      "r42_run": "f186f7bd5bc4",
+      "r52_run": "f52e258bc380",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "rf",
+      "protocol": "S1",
+      "seed": 22,
+      "r42_run": "575fcb7d46d0",
+      "r52_run": "6176e32f79cc",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "rf",
+      "protocol": "S1",
+      "seed": 33,
+      "r42_run": "5236be1bcf6c",
+      "r52_run": "1a6388179855",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "rf",
+      "protocol": "S3",
+      "seed": 11,
+      "r42_run": "6963bd6ff011",
+      "r52_run": "1df751764e85",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "rf",
+      "protocol": "S3",
+      "seed": 22,
+      "r42_run": "f89cdda32ceb",
+      "r52_run": "88111509e3a7",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm",
+      "protocol": "S1",
+      "seed": 11,
+      "r42_run": "4070659ddf0a",
+      "r52_run": "ea5847d3269e",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm",
+      "protocol": "S1",
+      "seed": 22,
+      "r42_run": "1b49116dcce6",
+      "r52_run": "9df79c393070",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm",
+      "protocol": "S1",
+      "seed": 33,
+      "r42_run": "45697eb3d836",
+      "r52_run": "bdbeb83c73cb",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm",
+      "protocol": "S3",
+      "seed": 11,
+      "r42_run": "0db1542a892c",
+      "r52_run": "a47cb98b2184",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm",
+      "protocol": "S3",
+      "seed": 22,
+      "r42_run": "e4ba8bcb1c93",
+      "r52_run": "75bbefbd8f63",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "gru",
+      "protocol": "S1",
+      "seed": 11,
+      "r42_run": "abe9ffa168d1",
+      "r52_run": "038c424db6b7",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "gru",
+      "protocol": "S1",
+      "seed": 22,
+      "r42_run": "5e7cba6bb5e1",
+      "r52_run": "9ef411cded47",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "gru",
+      "protocol": "S1",
+      "seed": 33,
+      "r42_run": "b4a6ebb1dfb8",
+      "r52_run": "e0bf138dda8f",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "gru",
+      "protocol": "S3",
+      "seed": 11,
+      "r42_run": "ef4f691fbec2",
+      "r52_run": "7d57d0895c9e",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "gru",
+      "protocol": "S3",
+      "seed": 22,
+      "r42_run": "724e32b2e0d0",
+      "r52_run": "05719b5e06bf",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm_rf",
+      "protocol": "S1",
+      "seed": 11,
+      "r42_run": "5d2e4d9683c6",
+      "r52_run": "d44b418cc700",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm_rf",
+      "protocol": "S1",
+      "seed": 22,
+      "r42_run": "0c8a84794343",
+      "r52_run": "dfa10cd38ce5",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm_rf",
+      "protocol": "S1",
+      "seed": 33,
+      "r42_run": "d9bea0e376fa",
+      "r52_run": "c4141762fcdc",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm_rf",
+      "protocol": "S3",
+      "seed": 11,
+      "r42_run": "4769d250538d",
+      "r52_run": "77da0188a269",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    },
+    {
+      "model": "lstm_rf",
+      "protocol": "S3",
+      "seed": 22,
+      "r42_run": "f51ab4119821",
+      "r52_run": "4bf13a097c1d",
+      "scientific_settings_identical": true,
+      "different_fields": [
+        "dataset",
+        "dataset_fingerprint",
+        "datasets",
+        "results",
+        "split_manifest_sha256",
+        "split_root",
+        "study"
+      ]
+    }
+  ]
+}

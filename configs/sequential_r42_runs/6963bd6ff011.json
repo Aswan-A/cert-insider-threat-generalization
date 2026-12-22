@@ -1,0 +1,91 @@
+{
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "datasets": [
+    "r4.2"
+  ],
+  "device": "cuda:0",
+  "batch_size": 512,
+  "window_days": 14,
+  "epochs": 8,
+  "patience": 3,
+  "amp": true,
+  "sequence_ram_limit_gb": 8,
+  "smote_ratio": 0.1,
+  "train_frac": 0.8,
+  "val_frac": 0.15,
+  "gap_days": 7,
+  "roll_min_train_days": 120,
+  "roll_test_days": 30,
+  "bootstrap_n": 200,
+  "tuning_trials": 0,
+  "chunk_rows": 100000,
+  "raw": "Datasets",
+  "processed": "data/processed",
+  "results": "results/sequential_r42",
+  "models": [
+    "xgb",
+    "rf",
+    "lstm",
+    "gru",
+    "lstm_rf"
+  ],
+  "hybrid_rf": {
+    "n_estimators": 200,
+    "max_depth": 16,
+    "min_samples_leaf": 2,
+    "n_jobs": 4
+  },
+  "dataset": "r4.2",
+  "protocol": "S3",
+  "model": "rf",
+  "imbalance": "none",
+  "seed": 11,
+  "fold": 0,
+  "model_params": {
+    "n_estimators": 200,
+    "max_depth": 16,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "n_jobs": 4
+  },
+  "search": {
+    "n_estimators": [
+      200,
+      300,
+      500
+    ],
+    "max_depth": [
+      10,
+      20,
+      30,
+      null
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "max_features": [
+      "sqrt",
+      0.5,
+      1.0
+    ]
+  },
+  "ablation": "core",
+  "feature_groups": [
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "split_root": "splits/sequential_r42",
+  "study": "sequential_r42_none_v1",
+  "split_design": "S3 frozen fit/validation/test/random-calibration/temporal-calibration at split seed 11",
+  "split_manifest_sha256": "812f6aa97aa6aeca093ec10394f507f2d73b09d16ec5a5825b2a063fdfd6361f",
+  "implementation_hash": "971cc0cb88a1904bdc8888539b1e5872956fe894ad0d9813341d00a1719d1bb4",
+  "dataset_fingerprint": "30705d3da4a09f806f6e4ae076f314f3ffed1f570d3c90a2f30a985f0af01669"
+}

@@ -1,0 +1,13 @@
+{
+  "best_params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "n_jobs": -1,
+    "max_features": "sqrt"
+  },
+  "tuning_trials_completed": 30,
+  "validation_two_classes": true,
+  "selection_metric": "validation average precision",
+  "run_id": "b3818a069b6b"
+}

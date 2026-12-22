@@ -1,0 +1,1053 @@
+[
+  {
+    "dataset": "r4.2",
+    "protocol": "S2",
+    "seed": 11,
+    "fit": {
+      "n": 340680,
+      "n_pos": 675,
+      "n_users": 680,
+      "n_insiders": 48,
+      "n_positive_users": 48,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val": {
+      "n": 60120,
+      "n_pos": 75,
+      "n_users": 120,
+      "n_insiders": 8,
+      "n_positive_users": 8,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "test": {
+      "n": 100200,
+      "n_pos": 236,
+      "n_users": 200,
+      "n_insiders": 14,
+      "n_positive_users": 16,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val_random": {
+      "n": 8949,
+      "n_pos": 18,
+      "n_users": 120,
+      "n_insiders": 6,
+      "n_positive_users": 6,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val_temporal": {
+      "n": 9120,
+      "n_pos": 0,
+      "n_users": 120,
+      "n_insiders": 0,
+      "n_positive_users": 0,
+      "date_min": "2011-03-03",
+      "date_max": "2011-05-17"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": true
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 602,
+        "1": 63,
+        "3": 10
+      },
+      "val": {
+        "2": 61,
+        "1": 10,
+        "3": 4
+      },
+      "test": {
+        "2": 198,
+        "3": 26,
+        "1": 12
+      },
+      "val_random": {
+        "2": 13,
+        "1": 4,
+        "3": 1
+      },
+      "val_temporal": {}
+    }
+  },
+  {
+    "dataset": "r4.2",
+    "protocol": "S2",
+    "seed": 22,
+    "fit": {
+      "n": 340680,
+      "n_pos": 668,
+      "n_users": 680,
+      "n_insiders": 48,
+      "n_positive_users": 50,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val": {
+      "n": 60120,
+      "n_pos": 174,
+      "n_users": 120,
+      "n_insiders": 8,
+      "n_positive_users": 8,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "test": {
+      "n": 100200,
+      "n_pos": 144,
+      "n_users": 200,
+      "n_insiders": 14,
+      "n_positive_users": 14,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val_random": {
+      "n": 9065,
+      "n_pos": 26,
+      "n_users": 120,
+      "n_insiders": 6,
+      "n_positive_users": 6,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val_temporal": {
+      "n": 9120,
+      "n_pos": 25,
+      "n_users": 120,
+      "n_insiders": 3,
+      "n_positive_users": 3,
+      "date_min": "2011-03-03",
+      "date_max": "2011-05-17"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 577,
+        "1": 57,
+        "3": 34
+      },
+      "val": {
+        "2": 170,
+        "1": 4
+      },
+      "test": {
+        "2": 114,
+        "1": 24,
+        "3": 6
+      },
+      "val_random": {
+        "2": 25,
+        "1": 1
+      },
+      "val_temporal": {
+        "2": 24,
+        "1": 1
+      }
+    }
+  },
+  {
+    "dataset": "r4.2",
+    "protocol": "S2",
+    "seed": 33,
+    "fit": {
+      "n": 340680,
+      "n_pos": 672,
+      "n_users": 680,
+      "n_insiders": 48,
+      "n_positive_users": 48,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val": {
+      "n": 60120,
+      "n_pos": 125,
+      "n_users": 120,
+      "n_insiders": 8,
+      "n_positive_users": 8,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "test": {
+      "n": 100200,
+      "n_pos": 189,
+      "n_users": 200,
+      "n_insiders": 14,
+      "n_positive_users": 16,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val_random": {
+      "n": 8924,
+      "n_pos": 20,
+      "n_users": 120,
+      "n_insiders": 5,
+      "n_positive_users": 5,
+      "date_min": "2010-01-02",
+      "date_max": "2011-05-17"
+    },
+    "val_temporal": {
+      "n": 9120,
+      "n_pos": 11,
+      "n_users": 120,
+      "n_insiders": 1,
+      "n_positive_users": 1,
+      "date_min": "2011-03-03",
+      "date_max": "2011-05-17"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 600,
+        "1": 62,
+        "3": 10
+      },
+      "val": {
+        "2": 115,
+        "1": 6,
+        "3": 4
+      },
+      "test": {
+        "2": 146,
+        "3": 26,
+        "1": 17
+      },
+      "val_random": {
+        "2": 19,
+        "1": 1
+      },
+      "val_temporal": {
+        "2": 11
+      }
+    }
+  },
+  {
+    "dataset": "r4.2",
+    "protocol": "S4",
+    "seed": 11,
+    "fit": {
+      "n": 222360,
+      "n_pos": 450,
+      "n_users": 680,
+      "n_insiders": 33,
+      "n_positive_users": 33,
+      "date_min": "2010-01-02",
+      "date_max": "2010-11-24"
+    },
+    "val": {
+      "n": 7080,
+      "n_pos": 10,
+      "n_users": 120,
+      "n_insiders": 3,
+      "n_positive_users": 3,
+      "date_min": "2010-12-02",
+      "date_max": "2011-01-29"
+    },
+    "test": {
+      "n": 20200,
+      "n_pos": 36,
+      "n_users": 200,
+      "n_insiders": 2,
+      "n_positive_users": 3,
+      "date_min": "2011-02-06",
+      "date_max": "2011-05-17"
+    },
+    "val_random": {
+      "n": 6993,
+      "n_pos": 12,
+      "n_users": 120,
+      "n_insiders": 3,
+      "n_positive_users": 3,
+      "date_min": "2010-01-02",
+      "date_max": "2011-01-29"
+    },
+    "val_temporal": {
+      "n": 7080,
+      "n_pos": 10,
+      "n_users": 120,
+      "n_insiders": 3,
+      "n_positive_users": 3,
+      "date_min": "2010-12-02",
+      "date_max": "2011-01-29"
+    },
+    "underpowered": true,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 399,
+        "1": 43,
+        "3": 8
+      },
+      "val": {
+        "2": 7,
+        "3": 2,
+        "1": 1
+      },
+      "test": {
+        "2": 34,
+        "3": 2
+      },
+      "val_random": {
+        "2": 11,
+        "3": 1
+      },
+      "val_temporal": {
+        "2": 7,
+        "3": 2,
+        "1": 1
+      }
+    }
+  },
+  {
+    "dataset": "r4.2",
+    "protocol": "S4",
+    "seed": 22,
+    "fit": {
+      "n": 222360,
+      "n_pos": 442,
+      "n_users": 680,
+      "n_insiders": 36,
+      "n_positive_users": 38,
+      "date_min": "2010-01-02",
+      "date_max": "2010-11-24"
+    },
+    "val": {
+      "n": 7080,
+      "n_pos": 9,
+      "n_users": 120,
+      "n_insiders": 1,
+      "n_positive_users": 1,
+      "date_min": "2010-12-02",
+      "date_max": "2011-01-29"
+    },
+    "test": {
+      "n": 20200,
+      "n_pos": 29,
+      "n_users": 200,
+      "n_insiders": 1,
+      "n_positive_users": 1,
+      "date_min": "2011-02-06",
+      "date_max": "2011-05-17"
+    },
+    "val_random": {
+      "n": 7112,
+      "n_pos": 24,
+      "n_users": 120,
+      "n_insiders": 5,
+      "n_positive_users": 5,
+      "date_min": "2010-01-02",
+      "date_max": "2011-01-29"
+    },
+    "val_temporal": {
+      "n": 7080,
+      "n_pos": 9,
+      "n_users": 120,
+      "n_insiders": 1,
+      "n_positive_users": 1,
+      "date_min": "2010-12-02",
+      "date_max": "2011-01-29"
+    },
+    "underpowered": true,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 372,
+        "1": 42,
+        "3": 28
+      },
+      "val": {
+        "2": 9
+      },
+      "test": {
+        "2": 29
+      },
+      "val_random": {
+        "2": 24
+      },
+      "val_temporal": {
+        "2": 9
+      }
+    }
+  },
+  {
+    "dataset": "r4.2",
+    "protocol": "S4",
+    "seed": 33,
+    "fit": {
+      "n": 222360,
+      "n_pos": 500,
+      "n_users": 680,
+      "n_insiders": 36,
+      "n_positive_users": 36,
+      "date_min": "2010-01-02",
+      "date_max": "2010-11-24"
+    },
+    "val": {
+      "n": 7080,
+      "n_pos": 36,
+      "n_users": 120,
+      "n_insiders": 2,
+      "n_positive_users": 2,
+      "date_min": "2010-12-02",
+      "date_max": "2011-01-29"
+    },
+    "test": {
+      "n": 20200,
+      "n_pos": 35,
+      "n_users": 200,
+      "n_insiders": 3,
+      "n_positive_users": 4,
+      "date_min": "2011-02-06",
+      "date_max": "2011-05-17"
+    },
+    "val_random": {
+      "n": 7070,
+      "n_pos": 6,
+      "n_users": 120,
+      "n_insiders": 3,
+      "n_positive_users": 3,
+      "date_min": "2010-01-02",
+      "date_max": "2011-01-29"
+    },
+    "val_temporal": {
+      "n": 7080,
+      "n_pos": 36,
+      "n_users": 120,
+      "n_insiders": 2,
+      "n_positive_users": 2,
+      "date_min": "2010-12-02",
+      "date_max": "2011-01-29"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 446,
+        "1": 44,
+        "3": 10
+      },
+      "val": {
+        "2": 36
+      },
+      "test": {
+        "2": 28,
+        "3": 4,
+        "1": 3
+      },
+      "val_random": {
+        "2": 5,
+        "1": 1
+      },
+      "val_temporal": {
+        "2": 36
+      }
+    }
+  },
+  {
+    "dataset": "r5.2",
+    "protocol": "S2",
+    "seed": 11,
+    "fit": {
+      "n": 703120,
+      "n_pos": 898,
+      "n_users": 1360,
+      "n_insiders": 67,
+      "n_positive_users": 67,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val": {
+      "n": 124080,
+      "n_pos": 134,
+      "n_users": 240,
+      "n_insiders": 12,
+      "n_positive_users": 12,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "test": {
+      "n": 206800,
+      "n_pos": 275,
+      "n_users": 400,
+      "n_insiders": 20,
+      "n_positive_users": 20,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val_random": {
+      "n": 18715,
+      "n_pos": 21,
+      "n_users": 240,
+      "n_insiders": 9,
+      "n_positive_users": 9,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val_temporal": {
+      "n": 18720,
+      "n_pos": 24,
+      "n_users": 240,
+      "n_insiders": 3,
+      "n_positive_users": 3,
+      "date_min": "2011-03-17",
+      "date_max": "2011-06-02"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 592,
+        "4": 238,
+        "1": 56,
+        "3": 12
+      },
+      "val": {
+        "2": 89,
+        "4": 32,
+        "1": 7,
+        "3": 6
+      },
+      "test": {
+        "2": 182,
+        "4": 69,
+        "1": 22,
+        "3": 2
+      },
+      "val_random": {
+        "2": 13,
+        "4": 5,
+        "1": 2,
+        "3": 1
+      },
+      "val_temporal": {
+        "2": 20,
+        "4": 2,
+        "3": 2
+      }
+    }
+  },
+  {
+    "dataset": "r5.2",
+    "protocol": "S2",
+    "seed": 22,
+    "fit": {
+      "n": 703120,
+      "n_pos": 942,
+      "n_users": 1360,
+      "n_insiders": 67,
+      "n_positive_users": 67,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val": {
+      "n": 124080,
+      "n_pos": 164,
+      "n_users": 240,
+      "n_insiders": 12,
+      "n_positive_users": 12,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "test": {
+      "n": 206800,
+      "n_pos": 201,
+      "n_users": 400,
+      "n_insiders": 20,
+      "n_positive_users": 20,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val_random": {
+      "n": 18577,
+      "n_pos": 24,
+      "n_users": 240,
+      "n_insiders": 8,
+      "n_positive_users": 8,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val_temporal": {
+      "n": 18720,
+      "n_pos": 45,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2011-03-17",
+      "date_max": "2011-06-02"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 623,
+        "4": 262,
+        "1": 43,
+        "3": 14
+      },
+      "val": {
+        "2": 91,
+        "4": 62,
+        "1": 11
+      },
+      "test": {
+        "2": 149,
+        "1": 31,
+        "4": 15,
+        "3": 6
+      },
+      "val_random": {
+        "2": 15,
+        "4": 9
+      },
+      "val_temporal": {
+        "2": 26,
+        "4": 19
+      }
+    }
+  },
+  {
+    "dataset": "r5.2",
+    "protocol": "S2",
+    "seed": 33,
+    "fit": {
+      "n": 703120,
+      "n_pos": 891,
+      "n_users": 1360,
+      "n_insiders": 67,
+      "n_positive_users": 67,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val": {
+      "n": 124080,
+      "n_pos": 114,
+      "n_users": 240,
+      "n_insiders": 12,
+      "n_positive_users": 12,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "test": {
+      "n": 206800,
+      "n_pos": 302,
+      "n_users": 400,
+      "n_insiders": 20,
+      "n_positive_users": 20,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val_random": {
+      "n": 18508,
+      "n_pos": 15,
+      "n_users": 240,
+      "n_insiders": 6,
+      "n_positive_users": 6,
+      "date_min": "2010-01-02",
+      "date_max": "2011-06-02"
+    },
+    "val_temporal": {
+      "n": 18720,
+      "n_pos": 1,
+      "n_users": 240,
+      "n_insiders": 1,
+      "n_positive_users": 1,
+      "date_min": "2011-03-17",
+      "date_max": "2011-06-02"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 586,
+        "4": 241,
+        "1": 52,
+        "3": 12
+      },
+      "val": {
+        "2": 57,
+        "4": 38,
+        "1": 13,
+        "3": 6
+      },
+      "test": {
+        "2": 220,
+        "4": 60,
+        "1": 20,
+        "3": 2
+      },
+      "val_random": {
+        "2": 8,
+        "4": 5,
+        "1": 2
+      },
+      "val_temporal": {
+        "4": 1
+      }
+    }
+  },
+  {
+    "dataset": "r5.2",
+    "protocol": "S4",
+    "seed": 11,
+    "fit": {
+      "n": 459680,
+      "n_pos": 495,
+      "n_users": 1360,
+      "n_insiders": 37,
+      "n_positive_users": 37,
+      "date_min": "2010-01-02",
+      "date_max": "2010-12-05"
+    },
+    "val": {
+      "n": 14640,
+      "n_pos": 14,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2010-12-13",
+      "date_max": "2011-02-11"
+    },
+    "test": {
+      "n": 41600,
+      "n_pos": 52,
+      "n_users": 400,
+      "n_insiders": 7,
+      "n_positive_users": 7,
+      "date_min": "2011-02-19",
+      "date_max": "2011-06-02"
+    },
+    "val_random": {
+      "n": 14617,
+      "n_pos": 14,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2010-01-02",
+      "date_max": "2011-02-11"
+    },
+    "val_temporal": {
+      "n": 14640,
+      "n_pos": 14,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2010-12-13",
+      "date_max": "2011-02-11"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 393,
+        "4": 68,
+        "1": 28,
+        "3": 6
+      },
+      "val": {
+        "4": 6,
+        "2": 6,
+        "1": 2
+      },
+      "test": {
+        "4": 47,
+        "1": 5
+      },
+      "val_random": {
+        "2": 10,
+        "4": 3,
+        "1": 1
+      },
+      "val_temporal": {
+        "4": 6,
+        "2": 6,
+        "1": 2
+      }
+    }
+  },
+  {
+    "dataset": "r5.2",
+    "protocol": "S4",
+    "seed": 22,
+    "fit": {
+      "n": 459680,
+      "n_pos": 542,
+      "n_users": 1360,
+      "n_insiders": 38,
+      "n_positive_users": 38,
+      "date_min": "2010-01-02",
+      "date_max": "2010-12-05"
+    },
+    "val": {
+      "n": 14640,
+      "n_pos": 10,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2010-12-13",
+      "date_max": "2011-02-11"
+    },
+    "test": {
+      "n": 41600,
+      "n_pos": 50,
+      "n_users": 400,
+      "n_insiders": 5,
+      "n_positive_users": 5,
+      "date_min": "2011-02-19",
+      "date_max": "2011-06-02"
+    },
+    "val_random": {
+      "n": 14639,
+      "n_pos": 15,
+      "n_users": 240,
+      "n_insiders": 6,
+      "n_positive_users": 6,
+      "date_min": "2010-01-02",
+      "date_max": "2011-02-11"
+    },
+    "val_temporal": {
+      "n": 14640,
+      "n_pos": 10,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2010-12-13",
+      "date_max": "2011-02-11"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 444,
+        "4": 66,
+        "1": 24,
+        "3": 8
+      },
+      "val": {
+        "2": 6,
+        "4": 3,
+        "1": 1
+      },
+      "test": {
+        "2": 29,
+        "4": 15,
+        "1": 4,
+        "3": 2
+      },
+      "val_random": {
+        "2": 9,
+        "4": 4,
+        "1": 2
+      },
+      "val_temporal": {
+        "2": 6,
+        "4": 3,
+        "1": 1
+      }
+    }
+  },
+  {
+    "dataset": "r5.2",
+    "protocol": "S4",
+    "seed": 33,
+    "fit": {
+      "n": 459680,
+      "n_pos": 529,
+      "n_users": 1360,
+      "n_insiders": 38,
+      "n_positive_users": 38,
+      "date_min": "2010-01-02",
+      "date_max": "2010-12-05"
+    },
+    "val": {
+      "n": 14640,
+      "n_pos": 62,
+      "n_users": 240,
+      "n_insiders": 7,
+      "n_positive_users": 7,
+      "date_min": "2010-12-13",
+      "date_max": "2011-02-11"
+    },
+    "test": {
+      "n": 41600,
+      "n_pos": 44,
+      "n_users": 400,
+      "n_insiders": 7,
+      "n_positive_users": 7,
+      "date_min": "2011-02-19",
+      "date_max": "2011-06-02"
+    },
+    "val_random": {
+      "n": 14576,
+      "n_pos": 16,
+      "n_users": 240,
+      "n_insiders": 4,
+      "n_positive_users": 4,
+      "date_min": "2010-01-02",
+      "date_max": "2011-02-11"
+    },
+    "val_temporal": {
+      "n": 14640,
+      "n_pos": 62,
+      "n_users": 240,
+      "n_insiders": 7,
+      "n_positive_users": 7,
+      "date_min": "2010-12-13",
+      "date_max": "2011-02-11"
+    },
+    "underpowered": false,
+    "zero_positive_test": false,
+    "zero_positive_fit": false,
+    "zero_positive_calibration": {
+      "val": false,
+      "val_random": false,
+      "val_temporal": false
+    },
+    "fit_test_users_disjoint": true,
+    "fit_validation_users_disjoint": true,
+    "fit_calibration_users_disjoint": true,
+    "test_calibration_users_disjoint": true,
+    "scenario_counts": {
+      "fit": {
+        "2": 420,
+        "4": 74,
+        "1": 29,
+        "3": 6
+      },
+      "val": {
+        "2": 29,
+        "4": 28,
+        "1": 3,
+        "3": 2
+      },
+      "test": {
+        "4": 36,
+        "1": 8
+      },
+      "val_random": {
+        "2": 14,
+        "4": 2
+      },
+      "val_temporal": {
+        "2": 29,
+        "4": 28,
+        "1": 3,
+        "3": 2
+      }
+    }
+  }
+]

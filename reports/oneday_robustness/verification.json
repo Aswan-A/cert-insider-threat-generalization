@@ -1,0 +1,247 @@
+{
+  "passed": true,
+  "verified_runs": 20,
+  "expected": 20,
+  "runs": [
+    {
+      "run_id": "7f86e8c58328",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.928063895579838,
+        "roc_auc": 0.9983761908462543,
+        "precision": 0.9760479041916168,
+        "recall": 0.8274111675126904,
+        "f1": 0.8956043956043956,
+        "accuracy": 0.9996207584830339
+      }
+    },
+    {
+      "run_id": "cbc5c433dd3d",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.8276744524454661,
+        "roc_auc": 0.9940462115132893,
+        "precision": 0.8367346938775511,
+        "recall": 0.7884615384615384,
+        "f1": 0.8118811881188119,
+        "accuracy": 0.9994356435643564
+      }
+    },
+    {
+      "run_id": "e108e6ac0c81",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.8502582328896119,
+        "roc_auc": 0.9967132736928572,
+        "precision": 0.9428571428571428,
+        "recall": 0.7586206896551724,
+        "f1": 0.8407643312101911,
+        "accuracy": 0.999637330754352
+      }
+    },
+    {
+      "run_id": "ff18a7c92582",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.7101931917071223,
+        "roc_auc": 0.9788980184353068,
+        "precision": 0.8522167487684729,
+        "recall": 0.6360294117647058,
+        "f1": 0.728421052631579,
+        "accuracy": 0.9993798076923077
+      }
+    },
+    {
+      "run_id": "94ee7e4ecc1f",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.8024574397494436,
+        "roc_auc": 0.9979632083118725,
+        "precision": 0.8431372549019608,
+        "recall": 0.6548223350253807,
+        "f1": 0.7371428571428571,
+        "accuracy": 0.9990818363273453
+      }
+    },
+    {
+      "run_id": "c9c3041cbb47",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.6016508654287832,
+        "roc_auc": 0.9967386793920847,
+        "precision": 0.6218487394957983,
+        "recall": 0.47435897435897434,
+        "f1": 0.5381818181818182,
+        "accuracy": 0.9987425742574257
+      }
+    },
+    {
+      "run_id": "fd1b7951ff05",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.7801055249521698,
+        "roc_auc": 0.9970761508049866,
+        "precision": 0.7608695652173914,
+        "recall": 0.6704980842911877,
+        "f1": 0.7128309572301426,
+        "accuracy": 0.9993181818181818
+      }
+    },
+    {
+      "run_id": "5ac9a7e1f92a",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.7281205457714321,
+        "roc_auc": 0.9913822189990531,
+        "precision": 0.7863636363636364,
+        "recall": 0.6360294117647058,
+        "f1": 0.7032520325203252,
+        "accuracy": 0.9992980769230769
+      }
+    },
+    {
+      "run_id": "4f0ca3fa6321",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.4058781033237946,
+        "roc_auc": 0.9573199956392612,
+        "precision": 0.62882096069869,
+        "recall": 0.3469879518072289,
+        "f1": 0.4472049689440994,
+        "accuracy": 0.9982288557213931
+      }
+    },
+    {
+      "run_id": "676ce4981e12",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.5300695237997269,
+        "roc_auc": 0.9924388882749694,
+        "precision": 0.532608695652174,
+        "recall": 0.5485074626865671,
+        "f1": 0.5404411764705882,
+        "accuracy": 0.9983443708609272
+      }
+    },
+    {
+      "run_id": "4b1e54460332",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.8506346008045275,
+        "roc_auc": 0.9984733569970486,
+        "precision": 0.6401446654611211,
+        "recall": 0.8530120481927711,
+        "f1": 0.731404958677686,
+        "accuracy": 0.9987064676616916
+      }
+    },
+    {
+      "run_id": "8e7f6e80afcb",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.9353683131348765,
+        "roc_auc": 0.9997650272639668,
+        "precision": 0.8321917808219178,
+        "recall": 0.9067164179104478,
+        "f1": 0.8678571428571429,
+        "accuracy": 0.9995099337748344
+      }
+    },
+    {
+      "run_id": "460a998686fe",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.3856645599381327,
+        "roc_auc": 0.9640425196829279,
+        "precision": 0.5036363636363637,
+        "recall": 0.4171686746987952,
+        "f1": 0.45634266886326197,
+        "accuracy": 0.9984057971014493
+      }
+    },
+    {
+      "run_id": "4f96cfbd2d0b",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.2940299744982886,
+        "roc_auc": 0.9792239951379569,
+        "precision": 0.5025906735751295,
+        "recall": 0.2141280353200883,
+        "f1": 0.30030959752321984,
+        "accuracy": 0.9985512820512821
+      }
+    },
+    {
+      "run_id": "26e3f743167a",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.8304322594136926,
+        "roc_auc": 0.9983027387969436,
+        "precision": 0.7962382445141066,
+        "recall": 0.7650602409638554,
+        "f1": 0.7803379416282642,
+        "accuracy": 0.9993091787439613
+      }
+    },
+    {
+      "run_id": "5465538f2de7",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.8277706979028782,
+        "roc_auc": 0.9982657646976555,
+        "precision": 0.8994252873563219,
+        "recall": 0.6909492273730684,
+        "f1": 0.7815230961298377,
+        "accuracy": 0.9994391025641025
+      }
+    },
+    {
+      "run_id": "dd4561197999",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.5311091229772001,
+        "roc_auc": 0.9916699212492714,
+        "precision": 0.6410256410256411,
+        "recall": 0.4807692307692308,
+        "f1": 0.5494505494505495,
+        "accuracy": 0.9987821782178218
+      }
+    },
+    {
+      "run_id": "2655d21a3f8d",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.6479395974385117,
+        "roc_auc": 0.9916029861812456,
+        "precision": 0.7410714285714286,
+        "recall": 0.532051282051282,
+        "f1": 0.6194029850746269,
+        "accuracy": 0.998990099009901
+      }
+    },
+    {
+      "run_id": "8c8a8c9d974e",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.6240542819040228,
+        "roc_auc": 0.9735101841321909,
+        "precision": 0.8490566037735849,
+        "recall": 0.4963235294117647,
+        "f1": 0.6264501160092807,
+        "accuracy": 0.9992259615384615
+      }
+    },
+    {
+      "run_id": "7bdcb8e3af5b",
+      "passed": true,
+      "independently_recomputed": {
+        "pr_auc": 0.5512200876800449,
+        "roc_auc": 0.9629640825559216,
+        "precision": 0.7951807228915663,
+        "recall": 0.4852941176470588,
+        "f1": 0.6027397260273972,
+        "accuracy": 0.9991634615384616
+      }
+    }
+  ]
+}

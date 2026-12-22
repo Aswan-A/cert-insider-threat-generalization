@@ -1,0 +1,14 @@
+{
+  "run_id": "dea1538803db",
+  "passed": true,
+  "metrics_recomputed": {
+    "precision": 0.4044943820224719,
+    "recall": 0.8955223880597015,
+    "f1": 0.5572755417956656,
+    "accuracy": 0.9986170212765958,
+    "pr_auc": 0.8015139226875334,
+    "roc_auc": 0.999443775512536
+  },
+  "test_membership_verified": true,
+  "calibration_separation_verified": true
+}

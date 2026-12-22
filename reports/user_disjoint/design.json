@@ -1,0 +1,38 @@
+{
+  "new_runs": 27,
+  "user_disjoint_runs": 24,
+  "window_replication_runs": 3,
+  "datasets": [
+    "r4.2",
+    "r5.2"
+  ],
+  "models": [
+    "xgb",
+    "lstm"
+  ],
+  "protocols": [
+    "S2",
+    "S4"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "training_budget_hours": 20,
+  "overall_budget_hours": 24,
+  "imbalance": "none",
+  "schema_features": 220,
+  "original_settings_preserved": true,
+  "window_comparison": "r5.2 S3 windows 1/14, three model seeds, fixed split seed 11",
+  "validation": "Held users from outer training population; S4 also has temporal embargo. Calibration restricted to validation users.",
+  "deployment": "Unseen users with historical unlabelled behavior available; not zero-history cold start.",
+  "user_stratification": "Known insider and non-insider users stratified using existing shared split function; label-informed evaluation design.",
+  "partition_policy": "Preselected seeds retained even if underpowered or single-class; no score-based replacement.",
+  "limitations": [
+    "S1/S3 versus S2/S4 change training populations and test users; differences are descriptive, not causal leakage effects.",
+    "S2/S4 seeds change both user membership and model randomness; S3 repeated seeds change only model randomness.",
+    "Original S1 has three seeds; original S3 has two. Window-specific added S3 seed33 is separate from factorial summary.",
+    "G2 remains present in both window-length settings; frozen checkpoints are not reused for new user partitions."
+  ]
+}

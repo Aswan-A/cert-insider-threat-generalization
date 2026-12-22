@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "refits": 55,
+  "transfer_rescoring_check": "saved target predictions reproduced within 1e-5",
+  "bootstrap_resamples": 1000,
+  "models_modified": 0,
+  "device": "cpu",
+  "xgboost": "3.4.1"
+}

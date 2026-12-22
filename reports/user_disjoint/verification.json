@@ -1,0 +1,386 @@
+{
+  "passed": true,
+  "verified_new_runs": 27,
+  "completed_new_runs": 27,
+  "expected": 27,
+  "runs": [
+    {
+      "run_id": "84b6ec594391",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.4963235294117647,
+        "recall": 0.5720338983050848,
+        "f1": 0.531496062992126,
+        "accuracy": 0.997624750499002,
+        "pr_auc": 0.4622300802909569,
+        "roc_auc": 0.9483659880268762
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "dedb977a9f67",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.4452054794520548,
+        "recall": 0.4513888888888889,
+        "f1": 0.4482758620689655,
+        "accuracy": 0.9984031936127744,
+        "pr_auc": 0.3927344202381195,
+        "roc_auc": 0.9789345744161048
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "2c35caaed2c7",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.2494802494802495,
+        "recall": 0.6349206349206349,
+        "f1": 0.3582089552238806,
+        "accuracy": 0.9957085828343314,
+        "pr_auc": 0.556420268283763,
+        "roc_auc": 0.9464919176350919
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "bc2e62b74a6a",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.8260869565217391,
+        "recall": 0.5277777777777778,
+        "f1": 0.6440677966101694,
+        "accuracy": 0.998960396039604,
+        "pr_auc": 0.7670307192973427,
+        "roc_auc": 0.9630508992924685
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "77ef68e6cb44",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.375,
+        "recall": 0.7241379310344828,
+        "f1": 0.49411764705882355,
+        "accuracy": 0.9978712871287129,
+        "pr_auc": 0.5011479502298999,
+        "roc_auc": 0.9986187066102069
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "818c647575c3",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.42,
+        "recall": 0.6,
+        "f1": 0.49411764705882355,
+        "accuracy": 0.9978712871287129,
+        "pr_auc": 0.5479395539379744,
+        "roc_auc": 0.9587078034784456
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "ffba7feb4ace",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.5938566552901023,
+        "recall": 0.7372881355932204,
+        "f1": 0.6578449905482041,
+        "accuracy": 0.9981936127744511,
+        "pr_auc": 0.7673689848701749,
+        "roc_auc": 0.9871112498804655
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "a6ad9becce2b",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.937007874015748,
+        "recall": 0.8263888888888888,
+        "f1": 0.8782287822878229,
+        "accuracy": 0.9996706586826347,
+        "pr_auc": 0.942214356061379,
+        "roc_auc": 0.999743685202953
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "3d4ae2ecaa70",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.95,
+        "recall": 0.7037037037037037,
+        "f1": 0.8085106382978723,
+        "accuracy": 0.99937125748503,
+        "pr_auc": 0.8491941520983979,
+        "roc_auc": 0.981914476180107
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "4200ba5dc414",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.918918918918919,
+        "recall": 0.9444444444444444,
+        "f1": 0.9315068493150684,
+        "accuracy": 0.9997524752475248,
+        "pr_auc": 0.9455498967207666,
+        "roc_auc": 0.9951811809826093
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "3a9a1e8d8365",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 1.0,
+        "recall": 0.2413793103448276,
+        "f1": 0.3888888888888889,
+        "accuracy": 0.9989108910891089,
+        "pr_auc": 0.9603216068733309,
+        "roc_auc": 0.9999111048808549
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "d28df20c2d62",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.9142857142857143,
+        "recall": 0.9142857142857143,
+        "f1": 0.9142857142857143,
+        "accuracy": 0.9997029702970297,
+        "pr_auc": 0.9354896438278195,
+        "roc_auc": 0.99278806985229
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "29939c60c32a",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.8670886075949367,
+        "recall": 0.49818181818181817,
+        "f1": 0.6327944572748267,
+        "accuracy": 0.9992311411992263,
+        "pr_auc": 0.645866269683897,
+        "roc_auc": 0.9957730761188939
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "5fc7198d8d22",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.11169284467713787,
+        "recall": 0.6368159203980099,
+        "f1": 0.1900519673348181,
+        "accuracy": 0.9947243713733075,
+        "pr_auc": 0.20905319250373042,
+        "roc_auc": 0.97414727677206
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "263028e1b471",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.3911764705882353,
+        "recall": 0.44039735099337746,
+        "f1": 0.4143302180685358,
+        "accuracy": 0.9981818181818182,
+        "pr_auc": 0.36130420315235473,
+        "roc_auc": 0.9723727981843417
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "c03df4219397",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.5192307692307693,
+        "recall": 0.5192307692307693,
+        "f1": 0.5192307692307693,
+        "accuracy": 0.9987980769230769,
+        "pr_auc": 0.48900594576086504,
+        "roc_auc": 0.9853029119239286
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "c3ac9c146f27",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.3333333333333333,
+        "recall": 0.56,
+        "f1": 0.417910447761194,
+        "accuracy": 0.998125,
+        "pr_auc": 0.25372939870786065,
+        "roc_auc": 0.9777188929001204
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "68f779528213",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.3119266055045872,
+        "recall": 0.7727272727272727,
+        "f1": 0.4444444444444444,
+        "accuracy": 0.9979567307692307,
+        "pr_auc": 0.2893702177930423,
+        "roc_auc": 0.9946917193885141
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "67c580ba8e0e",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.9901477832512315,
+        "recall": 0.730909090909091,
+        "f1": 0.8410041841004184,
+        "accuracy": 0.9996324951644101,
+        "pr_auc": 0.9571815596001847,
+        "roc_auc": 0.9997749601082854
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "dea1538803db",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.4044943820224719,
+        "recall": 0.8955223880597015,
+        "f1": 0.5572755417956656,
+        "accuracy": 0.9986170212765958,
+        "pr_auc": 0.8015139226875334,
+        "roc_auc": 0.999443775512536
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "116dcf3efc16",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.8661417322834646,
+        "recall": 0.7284768211920529,
+        "f1": 0.7913669064748201,
+        "accuracy": 0.9994390715667312,
+        "pr_auc": 0.827231248370844,
+        "roc_auc": 0.996566841338168
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "176dc75a0084",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.9423076923076923,
+        "recall": 0.9423076923076923,
+        "f1": 0.9423076923076923,
+        "accuracy": 0.9998557692307692,
+        "pr_auc": 0.9653023103775696,
+        "roc_auc": 0.9998921543941761
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "1c0eebeca6dd",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.9393939393939394,
+        "recall": 0.62,
+        "f1": 0.7469879518072289,
+        "accuracy": 0.9994951923076923,
+        "pr_auc": 0.924039256870874,
+        "roc_auc": 0.999870036101083
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "e3fb99e8b0c8",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "accuracy": 0.9994711538461538,
+        "pr_auc": 0.825987245773644,
+        "roc_auc": 0.9995083304894162
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "026e4ad228f0",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.6746031746031746,
+        "recall": 0.625,
+        "f1": 0.648854961832061,
+        "accuracy": 0.9991153846153846,
+        "pr_auc": 0.6687702455721363,
+        "roc_auc": 0.990723286758476
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "a8e5c9f49b5a",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.7019607843137254,
+        "recall": 0.6580882352941176,
+        "f1": 0.6793168880455408,
+        "accuracy": 0.9991875,
+        "pr_auc": 0.7056902076821134,
+        "roc_auc": 0.9932764522950828
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    },
+    {
+      "run_id": "5ddc7cdbe81e",
+      "passed": true,
+      "metrics_recomputed": {
+        "precision": 0.648936170212766,
+        "recall": 0.4485294117647059,
+        "f1": 0.5304347826086957,
+        "accuracy": 0.9989615384615385,
+        "pr_auc": 0.48961850126419376,
+        "roc_auc": 0.9437818378020352
+      },
+      "test_membership_verified": true,
+      "calibration_separation_verified": true
+    }
+  ]
+}

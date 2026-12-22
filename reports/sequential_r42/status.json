@@ -1,0 +1,27 @@
+{
+  "updated": "2026-10-13T11:18:08.363059+05:30",
+  "completed": 25,
+  "expected": 25,
+  "complete": true,
+  "models": {
+    "xgb": 5,
+    "rf": 5,
+    "lstm": 5,
+    "gru": 5,
+    "lstm_rf": 5
+  },
+  "current": "Sequential study complete",
+  "error": null,
+  "imbalance": "none",
+  "protocol_seeds": {
+    "S1": [
+      11,
+      22,
+      33
+    ],
+    "S3": [
+      11,
+      22
+    ]
+  }
+}

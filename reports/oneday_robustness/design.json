@@ -1,0 +1,24 @@
+{
+  "expected_runs": 20,
+  "seed": 11,
+  "imbalance": "none",
+  "cutoff_fractions": [
+    0.6,
+    0.7
+  ],
+  "baseline_fraction": 0.8,
+  "maximum_wall_hours": 24,
+  "training_wall_hours": 20,
+  "convergence": {
+    "max_epochs": 20,
+    "patience": 5,
+    "warm_start": "copied baseline final epoch checkpoint, including optimizer and RNG state"
+  },
+  "limitations": [
+    "Single-seed sensitivity analyses, not new multi-seed estimates.",
+    "Changing window14 to window1 retains G2 engineered history features.",
+    "Cutoff comparisons change training duration and test populations together.",
+    "Convergence changes both maximum epochs and patience; a training-budget sensitivity.",
+    "Previously observed baseline tests motivate this exploratory follow-up; no untouched final holdout."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "best_params": {
+    "n_estimators": 200,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "max_bin": 128,
+    "n_jobs": 4,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8
+  },
+  "tuning_trials_completed": 0,
+  "validation_two_classes": true,
+  "selection_metric": "validation average precision",
+  "run_id": "7163866539a1"
+}

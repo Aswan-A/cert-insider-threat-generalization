@@ -1,0 +1,4 @@
+webmail: 'gmail\.com|mail\.yahoo\.com|outlook\.com|hotmail\.com'
+cloud_storage: 'dropbox\.com|drive\.google\.com|docs\.google\.com|box\.com|onedrive'
+job_search: 'monster\.com|careerbuilder\.com|indeed\.com|jobsearch|job-search|careers'
+social: 'facebook\.com|linkedin\.com|twitter\.com|instagram\.com'

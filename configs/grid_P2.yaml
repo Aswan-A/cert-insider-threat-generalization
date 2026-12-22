@@ -1,0 +1,3 @@
+datasets: [r5.2, r6.2]
+protocols: [S1, S2, S3, S4]
+imbalances: [smote]

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "run_id": "7d57d0895c9e",
+  "metrics_recomputed": true,
+  "calibration_held_out": true,
+  "model": "gru",
+  "protocol": "S3",
+  "seed": 11
+}

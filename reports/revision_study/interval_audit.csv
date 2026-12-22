@@ -1,0 +1,12 @@
+comparisons,n,min_valid_resamples,median_valid_resamples,under_900,min_positive_users,below_zero,above_zero,include_zero
+"matched S1 vs S3, baseline (Fig. 2)",20,998,1000.0,0,9.0,0,15,5
+"matched S1 vs S3, tree refits",8,1000,1000.0,0,9.0,0,4,4
+"XGBoost minus LSTM, identical rows",22,601,1000.0,1,1.0,0,21,1
+no-G3 minus baseline,20,1000,1000.0,0,14.0,1,3,16
+XGBoost withheld minus full,35,847,1000.0,3,,35,0,0
+RF withheld minus full,35,847,1000.0,3,,35,0,0
+rolling-origin XGBoost withheld minus full,32,608,982.5,9,,32,0,0
+job-search removed minus full,10,1000,1000.0,0,,0,2,8
+recurrent refit minus baseline,20,1000,1000.0,0,14.0,0,8,12
+"matched S1 vs S3, recurrent refits",8,1000,1000.0,0,9.0,0,6,2
+count-matched minus withheld,35,847,1000.0,3,2.0,0,35,0

@@ -1,0 +1,14 @@
+{
+  "run_id": "a6ad9becce2b",
+  "passed": true,
+  "metrics_recomputed": {
+    "precision": 0.937007874015748,
+    "recall": 0.8263888888888888,
+    "f1": 0.8782287822878229,
+    "accuracy": 0.9996706586826347,
+    "pr_auc": 0.942214356061379,
+    "roc_auc": 0.999743685202953
+  },
+  "test_membership_verified": true,
+  "calibration_separation_verified": true
+}

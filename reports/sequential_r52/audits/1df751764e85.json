@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "run_id": "1df751764e85",
+  "metrics_recomputed": true,
+  "calibration_held_out": true,
+  "model": "rf",
+  "protocol": "S3",
+  "seed": 11
+}

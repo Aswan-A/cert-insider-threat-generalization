@@ -1,0 +1,30 @@
+{
+  "dataset": "r5.2",
+  "updated": "2026-10-17T04:20:19.127253+05:30",
+  "stage": "complete",
+  "current": "r5.2 replication complete",
+  "completed": 25,
+  "expected": 25,
+  "models": {
+    "xgb": 5,
+    "rf": 5,
+    "lstm": 5,
+    "gru": 5,
+    "lstm_rf": 5
+  },
+  "complete": true,
+  "error": null,
+  "reference": "25 completed r4.2 runs",
+  "imbalance": "none",
+  "protocol_seeds": {
+    "S1": [
+      11,
+      22,
+      33
+    ],
+    "S3": [
+      11,
+      22
+    ]
+  }
+}

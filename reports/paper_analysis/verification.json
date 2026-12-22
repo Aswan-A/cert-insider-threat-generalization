@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "original_runs_preserved": 97,
+  "files_checked": 388,
+  "weighted_metric_self_checks": 30,
+  "paired_comparisons": 27,
+  "metrics_per_comparison": 5,
+  "requested_bootstrap_resamples": 1000,
+  "pair_alignment": "unit_id, user, date and label exact equality asserted",
+  "models_retrained": 0,
+  "dummy_baselines_independently_checked": 97
+}

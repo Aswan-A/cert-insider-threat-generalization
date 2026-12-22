@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+imbalanced-learn
+xgboost
+torch
+pyarrow
+PyYAML
+joblib
+psutil
+matplotlib

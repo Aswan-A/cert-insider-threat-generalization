@@ -1,0 +1,17 @@
+{
+  "expected_runs": 52,
+  "imbalance_default": "none",
+  "variants": {
+    "no_G3": 20,
+    "refit": 20,
+    "class_weight": 6,
+    "tuned": 6
+  },
+  "limitations": [
+    "Follow-up motivated by review of earlier results; exploratory, no untouched holdout.",
+    "Refit runs score calibration rows that were fitted; their thresholds are in-sample and only AP/ROC-AUC are interpreted.",
+    "XGBoost monitors but never early-stops on validation; RF ignores validation; refit therefore needs no model selection.",
+    "Tuning uses validation AP only (temporal validation in S3); six trials are a light search, not an optimum.",
+    "no_G3 removes psychometric and organizational inputs; it tests these proxies, not all identity information."
+  ]
+}
